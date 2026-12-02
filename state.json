@@ -12,6 +12,8 @@
     "https://hoeringsportalen.dk/Hearing/Details/71227",
     "https://hoeringsportalen.dk/Hearing/Details/71228",
     "https://hoeringsportalen.dk/Hearing/Details/71240",
+    "https://hoeringsportalen.dk/Hearing/Details/71249",
+    "https://hoeringsportalen.dk/Hearing/Details/71251",
     "https://hoeringsportalen.dk/Hearing/Details/71254",
     "https://hoeringsportalen.dk/Hearing/Details/71276",
     "https://hoeringsportalen.dk/Hearing/Details/71303",
@@ -20,6 +22,7 @@
     "https://hoeringsportalen.dk/Hearing/Details/71321",
     "https://hoeringsportalen.dk/Hearing/Details/71325",
     "https://hoeringsportalen.dk/Hearing/Details/71326",
+    "https://hoeringsportalen.dk/Hearing/Details/71341",
     "https://hoeringsportalen.dk/Hearing/Details/71377",
     "https://hoeringsportalen.dk/Hearing/Details/71398",
     "https://hoeringsportalen.dk/Hearing/Details/71405",
@@ -28,6 +31,7 @@
     "https://hoeringsportalen.dk/Hearing/Details/71419",
     "https://hoeringsportalen.dk/Hearing/Details/71439",
     "https://hoeringsportalen.dk/Hearing/Details/71451",
+    "https://hoeringsportalen.dk/Hearing/Details/71457",
     "https://hoeringsportalen.dk/Hearing/Details/71469",
     "https://hoeringsportalen.dk/Hearing/Details/71471",
     "https://hoeringsportalen.dk/Hearing/Details/71474",
@@ -116,6 +120,14 @@
     "https://hoeringsportalen.dk/Hearing/Details/71868",
     "https://hoeringsportalen.dk/Hearing/Details/71882",
     "https://hoeringsportalen.dk/Hearing/Details/71883",
+    "https://hoeringsportalen.dk/Hearing/Details/71884",
+    "https://hoeringsportalen.dk/Hearing/Details/71885",
+    "https://hoeringsportalen.dk/Hearing/Details/71894",
+    "https://hoeringsportalen.dk/Hearing/Details/71895",
+    "https://hoeringsportalen.dk/Hearing/Details/71898",
+    "https://hoeringsportalen.dk/Hearing/Details/71908",
+    "https://hoeringsportalen.dk/Hearing/Details/71913",
+    "https://hoeringsportalen.dk/Hearing/Details/71914",
     "https://www.ft.dk/samling/20252/lovforslag/L104/index.htm",
     "https://www.ft.dk/samling/20252/lovforslag/L105/index.htm",
     "https://www.ft.dk/samling/20252/lovforslag/L12/index.htm",
@@ -206,6 +218,10 @@
       {
         "dato": "2026-11-25",
         "titel": "Høring over miljørapport vedr. ændring af CAP-planen 2023 - 2027"
+      },
+      {
+        "dato": "2026-12-02",
+        "titel": "Høring over miljørapport vedr. ændring af CAP-planen 2023 - 2027"
       }
     ],
     "https://hoeringsportalen.dk/Hearing/Details/71552": [
@@ -270,6 +286,10 @@
       {
         "dato": "2026-10-14",
         "titel": "Bekendtgørelse om ansøgninger m.v. for landbrugere i Tast selv"
+      },
+      {
+        "dato": "2026-12-02",
+        "titel": "Bekendtgørelse om ansøgninger m.v. for landbrugere i Tast selv"
       }
     ],
     "https://hoeringsportalen.dk/Hearing/Details/71574": [
@@ -281,6 +301,10 @@
     "https://hoeringsportalen.dk/Hearing/Details/71628": [
       {
         "dato": "2026-10-14",
+        "titel": "Høring af tre bekendtgørelsesudkast der fastsætter bestemmelser om vurdering af overkompensation i de gældende støttebekendtgørelser til biogas"
+      },
+      {
+        "dato": "2026-12-02",
         "titel": "Høring af tre bekendtgørelsesudkast der fastsætter bestemmelser om vurdering af overkompensation i de gældende støttebekendtgørelser til biogas"
       }
     ],
@@ -518,6 +542,10 @@
     "https://hoeringsportalen.dk/Hearing/Details/71650": [
       {
         "dato": "2026-10-21",
+        "titel": "Høring over udkast til otte bekendtgørelser om betaling for myndighedsbehandling i Forsyningstilsynet"
+      },
+      {
+        "dato": "2026-12-02",
         "titel": "Høring over udkast til otte bekendtgørelser om betaling for myndighedsbehandling i Forsyningstilsynet"
       }
     ],
@@ -949,8 +977,80 @@
         "titel": "Forslag til lov om ændring af lov om energiafgift af mineralolieprodukter m.v. og registreringsafgiftsloven. (Lempelse af afgiften på benzin og diesel som motorbrændstof i 2027 og udskydelse af forhøjelsen af registreringsafgift for nulemissionskøretøjer med 1 år).",
         "status": ""
       }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71895": [
+      {
+        "dato": "2026-12-02",
+        "titel": "Høring af udkast til bekendtgørelse og miljørapport for udpegning af netfremskyndelsesområde til Ny netstruktur Nordjylland"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71884": [
+      {
+        "dato": "2026-12-02",
+        "titel": "Høring over udkast til bekendtgørelse om systemansvarlig virksomhed og anvendelse af eltransmissionsnettet m.v."
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71914": [
+      {
+        "dato": "2026-12-02",
+        "titel": "Vejledning om tilskud til midlertidig ekstensivering 2027"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71908": [
+      {
+        "dato": "2026-12-02",
+        "titel": "Udkast til national naturgenopretningsplan"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71898": [
+      {
+        "dato": "2026-12-02",
+        "titel": "Forslag til lov om ændring af lov om jagt og vildtforvaltning"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71894": [
+      {
+        "dato": "2026-12-02",
+        "titel": "Bekendtgørelse om tilskud til biodiversitetsskov 2027"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71457": [
+      {
+        "dato": "2026-12-02",
+        "titel": "Høring over udkast til forslag til lov om ændring af militær straffelov og militær retsplejelov (Skærpet indsats over for euforiserende stoffer m.v. i tjenesten)"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71913": [
+      {
+        "dato": "2026-12-02",
+        "titel": "Bekendtgørelse om forbud mod erhvervsmæssigt fiskeri og rekreativt fiskeri (fritidsfiskeri og lystfiskeri) af stenbider"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71341": [
+      {
+        "dato": "2026-12-02",
+        "titel": "Ændring af bekendtgørelse om kommunalt forbud mod ældre brændeovne"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71249": [
+      {
+        "dato": "2026-12-02",
+        "titel": "Høring af bekendtgørelse om tilskud til drikkevandsbeskyttende tiltag og til sløjfning af ubenyttede brønde og boringer"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71251": [
+      {
+        "dato": "2026-12-02",
+        "titel": "Høring over bekendtgørelse om tilskud til vandforsyningers beskyttelsesforanstaltninger over for PFAS i drikkevand"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71885": [
+      {
+        "dato": "2026-12-02",
+        "titel": "Bekendtgørelse om regulering af fiskeriet"
+      }
     ]
   },
-  "last_updated": "2026-11-25T07:22:58.819350+00:00",
+  "last_updated": "2026-12-02T07:25:24.547404+00:00",
   "_note": "høring-URLs + historik for lovforslag og høringer."
 }
