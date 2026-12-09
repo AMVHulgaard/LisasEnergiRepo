@@ -5,6 +5,7 @@
     "https://hoeringsportalen.dk/Hearing/Details/70531",
     "https://hoeringsportalen.dk/Hearing/Details/70776",
     "https://hoeringsportalen.dk/Hearing/Details/70800",
+    "https://hoeringsportalen.dk/Hearing/Details/70960",
     "https://hoeringsportalen.dk/Hearing/Details/71042",
     "https://hoeringsportalen.dk/Hearing/Details/71071",
     "https://hoeringsportalen.dk/Hearing/Details/71074",
@@ -128,6 +129,10 @@
     "https://hoeringsportalen.dk/Hearing/Details/71908",
     "https://hoeringsportalen.dk/Hearing/Details/71913",
     "https://hoeringsportalen.dk/Hearing/Details/71914",
+    "https://hoeringsportalen.dk/Hearing/Details/71920",
+    "https://hoeringsportalen.dk/Hearing/Details/71924",
+    "https://hoeringsportalen.dk/Hearing/Details/71926",
+    "https://hoeringsportalen.dk/Hearing/Details/71934",
     "https://www.ft.dk/samling/20252/lovforslag/L104/index.htm",
     "https://www.ft.dk/samling/20252/lovforslag/L105/index.htm",
     "https://www.ft.dk/samling/20252/lovforslag/L12/index.htm",
@@ -249,6 +254,10 @@
     "https://hoeringsportalen.dk/Hearing/Details/71579": [
       {
         "dato": "2026-10-07",
+        "titel": "Høring over ændring af markedsmæssighedsbekendtgørelsen"
+      },
+      {
+        "dato": "2026-12-09",
         "titel": "Høring over ændring af markedsmæssighedsbekendtgørelsen"
       }
     ],
@@ -396,6 +405,10 @@
       {
         "dato": "2026-10-14",
         "titel": "Bekendtgørelse om etableringsstøtte til unge landbrugere 2027"
+      },
+      {
+        "dato": "2026-12-09",
+        "titel": "Bekendtgørelse om etableringsstøtte til unge landbrugere 2027"
       }
     ],
     "https://hoeringsportalen.dk/Hearing/Details/71627": [
@@ -407,6 +420,10 @@
     "https://hoeringsportalen.dk/Hearing/Details/71615": [
       {
         "dato": "2026-10-14",
+        "titel": "Bekendtgørelse om betaling for kontrol med gødning og jordforbedringsmidler m.v."
+      },
+      {
+        "dato": "2026-12-09",
         "titel": "Bekendtgørelse om betaling for kontrol med gødning og jordforbedringsmidler m.v."
       }
     ],
@@ -585,6 +602,10 @@
       {
         "dato": "2026-10-21",
         "titel": "Bekendtgørelse om tilskud til pleje af græs- og naturarealer"
+      },
+      {
+        "dato": "2026-12-09",
+        "titel": "Bekendtgørelse om tilskud til pleje af græs- og naturarealer"
       }
     ],
     "https://hoeringsportalen.dk/Hearing/Details/71645": [
@@ -652,6 +673,10 @@
       {
         "dato": "2026-10-28",
         "titel": "Høring over udkast til bekendtgørelse om ændring af bilag 2 til lov om miljøvurderinger"
+      },
+      {
+        "dato": "2026-12-09",
+        "titel": "Høring over udkast til bekendtgørelse om ændring af bilag 2 til lov om miljøvurderinger"
       }
     ],
     "https://hoeringsportalen.dk/Hearing/Details/71660": [
@@ -699,6 +724,10 @@
     "https://hoeringsportalen.dk/Hearing/Details/71756": [
       {
         "dato": "2026-11-04",
+        "titel": "Ophævelse af overgangsbestemmelse i bekendtgørelse om affaldsvarmeprisloftet"
+      },
+      {
+        "dato": "2026-12-09",
         "titel": "Ophævelse af overgangsbestemmelse i bekendtgørelse om affaldsvarmeprisloftet"
       }
     ],
@@ -1049,8 +1078,38 @@
         "dato": "2026-12-02",
         "titel": "Bekendtgørelse om regulering af fiskeriet"
       }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71934": [
+      {
+        "dato": "2026-12-09",
+        "titel": "REACH-godkendelser: Høring om foreløbige forslag til Kommissionens gennemførelsesforordninger om godkendelse, fornyet godkendelse eller afvisning af anvendelser af særligt problematiske stoffer på bilag XIV, jf. Europa-Parlamentets og Rådets forordning (EF) nr. 1907/2006 om registrering, vurdering og godkendelse af samt begrænsninger for kemikalier (REACH)"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/70960": [
+      {
+        "dato": "2026-12-09",
+        "titel": "Udkast til bekendtgørelse om overførsel af affald og overførsel af brugt elektrisk og elektronisk udstyr (import-/eksportbekendtgørelsen)"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71924": [
+      {
+        "dato": "2026-12-09",
+        "titel": "Aktivstoffer i plantebeskyttelsesmidler: Høring om forslag til Kommissionens gennemførelsesforordninger om godkendelse, fornyelse, ikke-godkendelse, ikke-fornyelse eller administrativ forlængelse af aktivstoffer i plantebeskyttelsesmidler, og om ændringer af bilag III til Europa-Parlamentets og Rådets forordning (EF) nr. 1107/2009."
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71926": [
+      {
+        "dato": "2026-12-09",
+        "titel": "Vejledning om grundbetaling"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71920": [
+      {
+        "dato": "2026-12-09",
+        "titel": "Vejledning om slagtepræmie 2027"
+      }
     ]
   },
-  "last_updated": "2026-12-02T07:25:24.547404+00:00",
+  "last_updated": "2026-12-09T07:23:34.097926+00:00",
   "_note": "høring-URLs + historik for lovforslag og høringer."
 }
