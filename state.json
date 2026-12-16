@@ -20,6 +20,7 @@
     "https://hoeringsportalen.dk/Hearing/Details/71303",
     "https://hoeringsportalen.dk/Hearing/Details/71308",
     "https://hoeringsportalen.dk/Hearing/Details/71309",
+    "https://hoeringsportalen.dk/Hearing/Details/71315",
     "https://hoeringsportalen.dk/Hearing/Details/71321",
     "https://hoeringsportalen.dk/Hearing/Details/71325",
     "https://hoeringsportalen.dk/Hearing/Details/71326",
@@ -133,8 +134,22 @@
     "https://hoeringsportalen.dk/Hearing/Details/71924",
     "https://hoeringsportalen.dk/Hearing/Details/71926",
     "https://hoeringsportalen.dk/Hearing/Details/71934",
+    "https://hoeringsportalen.dk/Hearing/Details/71943",
+    "https://hoeringsportalen.dk/Hearing/Details/71944",
+    "https://hoeringsportalen.dk/Hearing/Details/71945",
+    "https://hoeringsportalen.dk/Hearing/Details/71946",
+    "https://hoeringsportalen.dk/Hearing/Details/71949",
+    "https://hoeringsportalen.dk/Hearing/Details/71950",
+    "https://hoeringsportalen.dk/Hearing/Details/71953",
+    "https://hoeringsportalen.dk/Hearing/Details/71958",
+    "https://hoeringsportalen.dk/Hearing/Details/71962",
+    "https://hoeringsportalen.dk/Hearing/Details/71964",
+    "https://hoeringsportalen.dk/Hearing/Details/71966",
+    "https://hoeringsportalen.dk/Hearing/Details/71968",
+    "https://hoeringsportalen.dk/Hearing/Details/71969",
     "https://www.ft.dk/samling/20252/lovforslag/L104/index.htm",
     "https://www.ft.dk/samling/20252/lovforslag/L105/index.htm",
+    "https://www.ft.dk/samling/20252/lovforslag/L112/index.htm",
     "https://www.ft.dk/samling/20252/lovforslag/L12/index.htm",
     "https://www.ft.dk/samling/20252/lovforslag/L13/index.htm",
     "https://www.ft.dk/samling/20252/lovforslag/L14/index.htm",
@@ -375,6 +390,10 @@
       {
         "dato": "2026-10-14",
         "titel": "Høring over bekendtgørelse om tilskud til ophugning af visse fiskefartøjer"
+      },
+      {
+        "dato": "2026-12-16",
+        "titel": "Høring over bekendtgørelse om tilskud til ophugning af visse fiskefartøjer"
       }
     ],
     "https://hoeringsportalen.dk/Hearing/Details/71608": [
@@ -442,6 +461,10 @@
     "https://hoeringsportalen.dk/Hearing/Details/71594": [
       {
         "dato": "2026-10-14",
+        "titel": "Supplerende høring over ændringer til udkast til bekendtgørelse om udledningsbaseret markregulering for 2027, udkast til bekendtgørelse om udlednings- og gødningsregnskab m.v. for 2027 og udkast til bekendtgørelse om virksomheders anvendelse af gødning og dyrkningsrelaterede tiltag"
+      },
+      {
+        "dato": "2026-12-16",
         "titel": "Supplerende høring over ændringer til udkast til bekendtgørelse om udledningsbaseret markregulering for 2027, udkast til bekendtgørelse om udlednings- og gødningsregnskab m.v. for 2027 og udkast til bekendtgørelse om virksomheders anvendelse af gødning og dyrkningsrelaterede tiltag"
       }
     ],
@@ -791,6 +814,10 @@
       {
         "dato": "2026-11-11",
         "titel": "Bekendtgørelse om kompensation for udledningsbaseret markregulering i 2027"
+      },
+      {
+        "dato": "2026-12-16",
+        "titel": "Bekendtgørelse om kompensation for udledningsbaseret markregulering i 2027"
       }
     ],
     "https://hoeringsportalen.dk/Hearing/Details/71744": [
@@ -967,6 +994,10 @@
       {
         "dato": "2026-11-25",
         "titel": "Ændring af bekendtgørelse om jordbrugets anvendelse af gødning i planperioden 2026/2027"
+      },
+      {
+        "dato": "2026-12-16",
+        "titel": "Ændring af bekendtgørelse om jordbrugets anvendelse af gødning i planperioden 2026/2027"
       }
     ],
     "https://hoeringsportalen.dk/Hearing/Details/71309": [
@@ -1041,6 +1072,10 @@
       {
         "dato": "2026-12-02",
         "titel": "Bekendtgørelse om tilskud til biodiversitetsskov 2027"
+      },
+      {
+        "dato": "2026-12-16",
+        "titel": "Bekendtgørelse om tilskud til biodiversitetsskov 2027"
       }
     ],
     "https://hoeringsportalen.dk/Hearing/Details/71457": [
@@ -1108,8 +1143,99 @@
         "dato": "2026-12-09",
         "titel": "Vejledning om slagtepræmie 2027"
       }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71966": [
+      {
+        "dato": "2026-12-16",
+        "titel": "Høring af udkast til bekendtgørelse om supplerende bestemmelser til forordning om indførelse af en kulstofgrænsetilpasningsmekanisme"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71958": [
+      {
+        "dato": "2026-12-16",
+        "titel": "Høring over forslag til lov om ændring af lov om elforsyning og lov om fremme af vedvarende energi"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71969": [
+      {
+        "dato": "2026-12-16",
+        "titel": "Høring vedr. udkast til bekendtgørelse om jagttegn"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71968": [
+      {
+        "dato": "2026-12-16",
+        "titel": "Bekendtgørelse om vejning, klassificering og indberetning af markedspriser for slagtekroppe af svin og kvæg"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71964": [
+      {
+        "dato": "2026-12-16",
+        "titel": "Vejledning om tilskud til stivelseskartofler 2027"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71950": [
+      {
+        "dato": "2026-12-16",
+        "titel": "Høring om forslag til forordning om beskyttelse af fjerkræ af arten Gallus gallus"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71953": [
+      {
+        "dato": "2026-12-16",
+        "titel": "Høring over lovforslag om ændring af lov om skove, lov om naturbeskyttelse, lov om planlægning og forskellige andre love"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71315": [
+      {
+        "dato": "2026-12-16",
+        "titel": "Bekendtgørelsesudkast til udmøntning af forslag til lov om bæredygtig forvaltning af næringsstoffer og drivhusgasser m.v. i land- og skovbruget (gødskningsloven)."
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71944": [
+      {
+        "dato": "2026-12-16",
+        "titel": "Høring over udkast til vejledning om kompensation for udledningsbaseret markregulering 2027"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71946": [
+      {
+        "dato": "2026-12-16",
+        "titel": "Vejledning om Økologisk arealstøtte 2027"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71943": [
+      {
+        "dato": "2026-12-16",
+        "titel": "Udkast til Vejledning om tilskud til miljø- og klimavenligt græs 2027"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71962": [
+      {
+        "dato": "2026-12-16",
+        "titel": "Høring over udkast til bekendtgørelse om gennemførelse af bygge- og anlægsprojekter i forbindelse med etablering af faciliteter til luftvarslingsradarer ved Radarhoved Bornholm og Radarhoved Skagen"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71949": [
+      {
+        "dato": "2026-12-16",
+        "titel": "Høring over udkast til bekendtgørelse om grænser for alkohol og bevidsthedspåvirkende stoffer på særlige områder for tjeneste i forsvaret"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71945": [
+      {
+        "dato": "2026-12-16",
+        "titel": "Høring over udkast til bekendtgørelse om bypass, nyttiggørelse og klapning af optaget havbundsmateriale"
+      }
+    ],
+    "https://www.ft.dk/samling/20252/lovforslag/L112/index.htm": [
+      {
+        "dato": "2026-12-16",
+        "titel": "Forslag til lov om ændring af lov om miljøbeskyttelse og lov om forurenet jord. (Gennemførelse af dele af direktiv om ændring af direktiv om industrielle emissioner og emissioner fra husdyropdræt (integreret forebyggelse og bekæmpelse af forurening) og dele af direktiv om luftkvaliteten og renere luft i Europa m.v.).",
+        "status": ""
+      }
     ]
   },
-  "last_updated": "2026-12-09T07:23:34.097926+00:00",
+  "last_updated": "2026-12-16T07:26:45.455212+00:00",
   "_note": "høring-URLs + historik for lovforslag og høringer."
 }
