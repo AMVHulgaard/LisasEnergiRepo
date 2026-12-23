@@ -16,6 +16,7 @@
     "https://hoeringsportalen.dk/Hearing/Details/71249",
     "https://hoeringsportalen.dk/Hearing/Details/71251",
     "https://hoeringsportalen.dk/Hearing/Details/71254",
+    "https://hoeringsportalen.dk/Hearing/Details/71265",
     "https://hoeringsportalen.dk/Hearing/Details/71276",
     "https://hoeringsportalen.dk/Hearing/Details/71303",
     "https://hoeringsportalen.dk/Hearing/Details/71308",
@@ -147,10 +148,26 @@
     "https://hoeringsportalen.dk/Hearing/Details/71966",
     "https://hoeringsportalen.dk/Hearing/Details/71968",
     "https://hoeringsportalen.dk/Hearing/Details/71969",
+    "https://hoeringsportalen.dk/Hearing/Details/71970",
+    "https://hoeringsportalen.dk/Hearing/Details/71973",
+    "https://hoeringsportalen.dk/Hearing/Details/71976",
+    "https://hoeringsportalen.dk/Hearing/Details/71985",
+    "https://hoeringsportalen.dk/Hearing/Details/71986",
+    "https://hoeringsportalen.dk/Hearing/Details/71989",
+    "https://hoeringsportalen.dk/Hearing/Details/71990",
+    "https://hoeringsportalen.dk/Hearing/Details/71995",
+    "https://hoeringsportalen.dk/Hearing/Details/71997",
+    "https://hoeringsportalen.dk/Hearing/Details/71998",
+    "https://hoeringsportalen.dk/Hearing/Details/72004",
+    "https://hoeringsportalen.dk/Hearing/Details/72005",
+    "https://hoeringsportalen.dk/Hearing/Details/72006",
+    "https://hoeringsportalen.dk/Hearing/Details/72010",
     "https://www.ft.dk/samling/20252/lovforslag/L104/index.htm",
     "https://www.ft.dk/samling/20252/lovforslag/L105/index.htm",
     "https://www.ft.dk/samling/20252/lovforslag/L112/index.htm",
+    "https://www.ft.dk/samling/20252/lovforslag/L115/index.htm",
     "https://www.ft.dk/samling/20252/lovforslag/L12/index.htm",
+    "https://www.ft.dk/samling/20252/lovforslag/L124/index.htm",
     "https://www.ft.dk/samling/20252/lovforslag/L13/index.htm",
     "https://www.ft.dk/samling/20252/lovforslag/L14/index.htm",
     "https://www.ft.dk/samling/20252/lovforslag/L15/index.htm",
@@ -263,6 +280,10 @@
     "https://hoeringsportalen.dk/Hearing/Details/71549": [
       {
         "dato": "2026-10-02",
+        "titel": "Fornyet høring af udkast til lov om ændring af lov om miljøbeskyttelse og lov om ændring af lov om jordforurening - (Implementering af dele af direktiv 2024/1785 om ændring af det gældende direktiv for industrielle emissioner (2010/75/EU)"
+      },
+      {
+        "dato": "2026-12-23",
         "titel": "Fornyet høring af udkast til lov om ændring af lov om miljøbeskyttelse og lov om ændring af lov om jordforurening - (Implementering af dele af direktiv 2024/1785 om ændring af det gældende direktiv for industrielle emissioner (2010/75/EU)"
       }
     ],
@@ -449,6 +470,10 @@
     "https://hoeringsportalen.dk/Hearing/Details/71607": [
       {
         "dato": "2026-10-14",
+        "titel": "Høring af afgrænsningsnotat for miljøvurdering af vandområdeplanerne 2027-2033"
+      },
+      {
+        "dato": "2026-12-23",
         "titel": "Høring af afgrænsningsnotat for miljøvurdering af vandområdeplanerne 2027-2033"
       }
     ],
@@ -683,6 +708,10 @@
     "https://hoeringsportalen.dk/Hearing/Details/71684": [
       {
         "dato": "2026-10-28",
+        "titel": "Høring over udkast til delprogram for luftovervågning under NOVANA"
+      },
+      {
+        "dato": "2026-12-23",
         "titel": "Høring over udkast til delprogram for luftovervågning under NOVANA"
       }
     ],
@@ -1016,6 +1045,10 @@
       {
         "dato": "2026-11-25",
         "titel": "Bekendtgørelse om regulering af erhvervsmæssigt fiskeri af anden fladfisk end rødspætte fra dansk indregistrerede fiskerfartøjer i tysk farvand i Østersøen"
+      },
+      {
+        "dato": "2026-12-23",
+        "titel": "Bekendtgørelse om regulering af erhvervsmæssigt fiskeri af anden fladfisk end rødspætte fra dansk indregistrerede fiskerfartøjer i tysk farvand i Østersøen"
       }
     ],
     "https://hoeringsportalen.dk/Hearing/Details/69895": [
@@ -1234,8 +1267,118 @@
         "titel": "Forslag til lov om ændring af lov om miljøbeskyttelse og lov om forurenet jord. (Gennemførelse af dele af direktiv om ændring af direktiv om industrielle emissioner og emissioner fra husdyropdræt (integreret forebyggelse og bekæmpelse af forurening) og dele af direktiv om luftkvaliteten og renere luft i Europa m.v.).",
         "status": ""
       }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/72010": [
+      {
+        "dato": "2026-12-23",
+        "titel": "Høring over udkast til ændring af elproduktionsbekendtgørelsen"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71989": [
+      {
+        "dato": "2026-12-23",
+        "titel": "Høring over udkast til emballagebekendtgørelsen"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71265": [
+      {
+        "dato": "2026-12-23",
+        "titel": "Høring af to bekendtgørelser, der gennemfører dele af gasdirektivet"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71973": [
+      {
+        "dato": "2026-12-23",
+        "titel": "Fornyet høring over ændring kontraktbekendtgørelsen"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71516": [
+      {
+        "dato": "2026-12-23",
+        "titel": "Udkast til bekendtgørelse om beredskab for almene vandforsyninger og spildevandsforsyningsselskaber (beredskabsbekendtgørelsen)"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/72004": [
+      {
+        "dato": "2026-12-23",
+        "titel": "Høring af udkast til to afgrænsningsnotater og en screeningsafgørelse efter miljøvurderingsloven"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71997": [
+      {
+        "dato": "2026-12-23",
+        "titel": "Udkast til bekendtgørelse om tilskud til permanent ekstensivering"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71995": [
+      {
+        "dato": "2026-12-23",
+        "titel": "Ø-støttevejledning 2027"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71970": [
+      {
+        "dato": "2026-12-23",
+        "titel": "Høring af udkast til vandområdeplanerne 2027-2033"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/72006": [
+      {
+        "dato": "2026-12-23",
+        "titel": "Udkast til bekendtgørelse om gennemførelse af bygge- og anlægsprojekt i forbindelse med etablering af operative faciliteter til NATO's Multinational Multirole Tanker Transport Fleet (MMF) på Flyvestation Karup"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/72005": [
+      {
+        "dato": "2026-12-23",
+        "titel": "Høring over udkast til bekendtgørelse om gennemførelse af bygge- og anlægsprojekt i forbindelse med renovering og udvidelse af landingsbaner m.v. på Flyvestation Karup"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71990": [
+      {
+        "dato": "2026-12-23",
+        "titel": "Høring over udkast til bekendtgørelse om fastsættelse af erhvervsevnetab i visse genoptagne sager om statsligt udsendtes arbejdsskader"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71986": [
+      {
+        "dato": "2026-12-23",
+        "titel": "Høring over udkast til bekendtgørelse om gennemførelse af bygge- og anlægsprojekt i forbindelse med etablering af garager og mandskabsfaciliteter på Dragonkasernen i Holstebro"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71985": [
+      {
+        "dato": "2026-12-23",
+        "titel": "Høring over udkast til cirkulære om ændring af cirkulære om aflønning mv. af personel til værnepligtstjeneste i forsvaret"
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71998": [
+      {
+        "dato": "2026-12-23",
+        "titel": "Offentlig høring over bekg. om regulering af fiskeri efter muslinger, østers og søstjerner."
+      }
+    ],
+    "https://hoeringsportalen.dk/Hearing/Details/71976": [
+      {
+        "dato": "2026-12-23",
+        "titel": "Udkast til Lov om ændring af lov om vandforsyning m.v. (Kontrol med indvinding af overfladevand og grundvand m.v.)"
+      }
+    ],
+    "https://www.ft.dk/samling/20252/lovforslag/L124/index.htm": [
+      {
+        "dato": "2026-12-23",
+        "titel": "Forslag til lov om supplerende bestemmelser til forordningen om cyberrobusthed.",
+        "status": ""
+      }
+    ],
+    "https://www.ft.dk/samling/20252/lovforslag/L115/index.htm": [
+      {
+        "dato": "2026-12-23",
+        "titel": "Forslag til lov om ændring af lov om fremme af energibesparelser i bygninger og forskellige andre love. (Indførelse af minimumsstandarder for energimæssig ydeevne, ændringer af energimærkningsordning, ordning for renoveringspas m.v.).",
+        "status": ""
+      }
     ]
   },
-  "last_updated": "2026-12-16T07:26:45.455212+00:00",
+  "last_updated": "2026-12-23T07:29:46.352743+00:00",
   "_note": "høring-URLs + historik for lovforslag og høringer."
 }
