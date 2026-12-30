@@ -162,6 +162,7 @@
     "https://hoeringsportalen.dk/Hearing/Details/72005",
     "https://hoeringsportalen.dk/Hearing/Details/72006",
     "https://hoeringsportalen.dk/Hearing/Details/72010",
+    "https://www.ft.dk/samling/20252/lovforslag/L10/index.htm",
     "https://www.ft.dk/samling/20252/lovforslag/L104/index.htm",
     "https://www.ft.dk/samling/20252/lovforslag/L105/index.htm",
     "https://www.ft.dk/samling/20252/lovforslag/L112/index.htm",
@@ -1377,8 +1378,15 @@
         "titel": "Forslag til lov om ændring af lov om fremme af energibesparelser i bygninger og forskellige andre love. (Indførelse af minimumsstandarder for energimæssig ydeevne, ændringer af energimærkningsordning, ordning for renoveringspas m.v.).",
         "status": ""
       }
+    ],
+    "https://www.ft.dk/samling/20252/lovforslag/L10/index.htm": [
+      {
+        "dato": "2026-12-30",
+        "titel": "Forslag til lov om ændring af lov om elforsyning. (Forenkling af regler for solcelleanlæg på offentlige bygninger).",
+        "status": "Loven forventes at træde i kraft den 14. september 2026. Forslaget er en genfremsættelse af L 107 fra samling 2024-25 og bygger på 'Aftale om udbygningen af sol og vind på land 2025'."
+      }
     ]
   },
-  "last_updated": "2026-12-23T07:29:46.352743+00:00",
+  "last_updated": "2026-12-30T07:17:54.885616+00:00",
   "_note": "høring-URLs + historik for lovforslag og høringer."
 }
